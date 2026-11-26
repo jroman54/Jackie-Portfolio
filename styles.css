@@ -1,0 +1,58 @@
+/* CSS by Jackie Roman */
+/* Color Palette:
+   - Primary: #8D6F53
+   - Secondary: #929B96
+   - Accent: #E3D0C2
+   - Background: #FAF9F7
+   - Card Background: #EDE4DB
+   - Text: #302820
+*/
+/* GLOBAL (base) MOBILE FIRST */
+body {
+    background-color: #FAF9F7;
+    color: #302820;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+header {
+    background-color: #EDE4DB;
+    color: #302820;
+}
+
+nav {
+    background-color: #929B96;
+}
+
+nav a {
+    color: #302820;
+}
+
+nav a:hover {
+    background-color: #E3D0C2;
+}
+
+main {
+    background-color: #FAF9F7;
+}
+
+h2 {
+    color: #8D6F53;
+}
+
+.card {
+    background-color: #EDE4DB;
+}
+
+aside {
+    background-color: #E3D0C2;
+}
+
+button {
+    background-color: #8D6F53;
+    color: #FFFFFF;
+}
+
+footer {
+    background-color: #302820;
+    color: #FAF9F7;
+}
