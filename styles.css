@@ -1,4 +1,5 @@
 /* CSS by Jackie Roman */
+
 /* Color Palette:
    - Primary: #8D6F53
    - Secondary: #929B96
@@ -7,28 +8,66 @@
    - Card Background: #EDE4DB
    - Text: #302820
 */
+
 /* GLOBAL (base) MOBILE FIRST */
+
 body {
     background-color: #FAF9F7;
     color: #302820;
     font-family: Arial, sans-serif;
     margin: 0;
+    line-height: 1.6;
 }
+
 header {
     background-color: #EDE4DB;
     color: #302820;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 2.8rem;
+    font-weight: normal;
+    margin: 0;
+}
+
+header p {
+    font-size: 1rem;
+    margin: 0.75rem 0 0;
 }
 
 nav {
     background-color: #929B96;
+    padding: 0.75rem 1rem;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
 }
 
 nav a {
     color: #302820;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem;
+    display: block;
 }
 
 nav a:hover {
     background-color: #E3D0C2;
+    border-radius: 5px;
+}
+
+nav a[aria-current="page"] {
+    border-bottom: 2px solid #302820;
 }
 
 main {
@@ -55,4 +94,293 @@ button {
 footer {
     background-color: #302820;
     color: #FAF9F7;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+footer h2 {
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: normal;
+    color: #FAF9F7;
+    margin: 0;
+}
+
+.footer-links {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 0;
+    margin: 1rem 0;
+}
+
+footer a {
+    color: #E3D0C2;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+footer p{
+    font-size: 0.85rem;
+    border-top: 1px solid #66574d;
+    padding-top: 1rem;
+    margin: 1.5rem 0 0;
+}
+
+/* HOME PAGE - HERO SECTION */
+
+.hero::before {
+    content: "──── ✧ ────";
+    display: block;
+    color: #8D6F53;
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    margin-bottom: 1.5rem;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background-color: #FAF9F7;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    font-weight: normal;
+    line-height: 1.2;
+    margin: 0 0 1.5rem;
+}
+
+.hero h2 em {
+    font-style: italic;
+    font-size: 1.3em;
+    display: block;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-size: 1.1rem;
+}
+
+/* HOME PAGE - INTRODUCTION */
+
+.introduction::before {
+    content: "──── ✧ ────";
+    display: block;
+    color: #8D6F53;
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    margin-bottom: 1.5rem;
+}
+
+.introduction {
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.introduction h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0 0 1.5rem;
+}
+
+.introduction p {
+    max-width: 650px;
+    margin: 0 auto 2rem;
+}
+
+.skills {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0;
+    margin: 0;
+}
+
+.skills li {
+    background-color: #E3D0C2;
+    padding: 0.5rem 1.25rem;
+    border-radius: 25px;
+    font-size: 0.9rem;
+}
+
+/* BUTTON LINKS */
+
+.button {
+    display: inline-block;
+    background-color: #8D6F53;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid #8D6F53;
+    border-radius: 6px;
+    font-weight: bold;
+    margin: 0.25rem;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #302820;
+    border-color: #302820;
+}
+
+.button-secondary {
+    background-color: transparent;
+    color: #8D6F53;
+}
+
+.button-secondary:hover {
+    background-color: #E3D0C2;
+    color: #302820;
+}
+/* HOME PAGE - FEATURED PROJECTS */
+
+.featured-projects {
+    background-color:#EDE4DB;
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.featured-projects h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0;
+}
+
+.featured-projects >p {
+    margin-bottom: 2rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto 2rem;
+}
+
+.project-card {
+    background-color:#FAF9F7;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(48, 40, 32, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(48, 40, 32, 0.15);
+}   
+
+.project-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.project-info h3 {
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+    font-weight: normal;
+    margin: 0.5rem 0;
+}
+
+.project-info .category {
+    color: #8d6f53;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.project-card img.poster-preview {
+    object-fit: contain;
+    background-color: #21162E;
+}
+
+.project-info a{
+    color: #8D6F53;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.project-info a:hover {
+    text-decoration: underline;
+}
+
+/* HOME PAGE - CONTACT CTA */
+
+.contact-cta {
+    background-color: #929B96;
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.contact-cta h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: normal;
+    color: #302820;
+    line-height: 1.2;
+    margin: 0 0 1.5rem;
+}
+
+.contact-cta h2 em {
+    display: block;
+    font-size: 1.3em;
+}
+
+.contact-cta p {
+    margin-bottom: 1.5rem;
+}
+
+.contact-cta .button {
+    background-color: #302820;
+    border-color: #302820;
+    color: #FAF9F7;
+}
+
+.contact-cta .button:hover {
+    background-color: #E3D0C2;
+    color: #302820;
+}
+/* TABLET */
+
+@media screen and (min-width: 600px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* DESKTOP */
+
+@media screen and (min-width: 900px) {
+    .project-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
