@@ -369,11 +369,266 @@ footer p{
     background-color: #E3D0C2;
     color: #302820;
 }
+
+/* ABOUT PAGE - HERO SECTION */
+
+.about-hero {
+    padding: 4rem 1.5rem;
+    text-align: center;
+}
+
+.about-hero::before {
+    content: "──── ✧ ────";
+    display: block;
+    color: #8D6F53;
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    margin-bottom: 1.5rem;
+}
+
+.about-hero h2 {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    font-weight: normal;
+    line-height: 1.2;
+    margin: 0 0 3rem;
+}
+
+.about-hero h2 em {
+    font-size: 1.3em;
+}
+
+.about-profile {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.profile-photo {
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    object-position: center 15%;
+    border-radius: 150px 150px 12px 12px;
+    margin: 0 auto;
+    display: block;
+}
+
+.about-intro h3 {
+    font-family: Georgia, serif;
+    color: #8D6F53;
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0 0 1rem;
+}
+
+.about-intro p {
+    font-size: 1.1rem;
+}
+
+/* ABOUT PAGE - CREATIVE JOURNEY */
+
+.creative-journey {
+    background-color: #EDE4DB;
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.creative-journey h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0 0 1.5rem;
+}
+
+.creative-journey > p {
+    max-width: 750px;
+    margin: 0 auto 2rem;
+}
+
+.journey-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.journey-card {
+    background-color: #FAF9F7;
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(48, 40, 32, 0.08);
+}
+
+.journey-card h3 {
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: normal;
+    color: #8D6F53;
+    margin: 0 0 1rem;
+}
+
+.journey-card p {
+    margin: 0;
+}
+
+/* ABOUT PAGE - SKILLS & TOOLS */
+
+.about-skills {
+    padding: 4rem 1.5rem;
+    text-align: center;
+}
+
+.about-skills h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0 0 2rem;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background-color: #EDE4DB;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.skill-card h3 {
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: normal;
+    color: #8D6F53;
+    margin: 0 0 1.25rem;
+}
+
+.skill-card .skills {
+    justify-content: flex-start;
+}
+
+.skill-card .skills li {
+    background-color: #FAF9F7;
+}
+
+/* ABOUT PAGE - DESIGN PHILOSOPHY */
+
+.design-philosophy {
+    background-color: #EDE4DB;
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.design-philosophy::before {
+    content: "──── ✧ ────";
+    display: block;
+    color: #8D6F53;
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    margin-bottom: 1.5rem;
+}
+
+.design-philosophy h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0 0 2rem;
+}
+
+.design-philosophy .design-quote {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-style: italic;
+    line-height: 1.4;
+    color: #302820;
+    margin: 0 auto 2rem;
+}
+
+.design-philosophy p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+/* ABOUT PAGE - BEYOND DESIGN */
+
+.beyond-design {
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.beyond-design h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0 0 1.5rem;
+}
+
+.beyond-design h2 em {
+    font-size: 1.3em;
+}
+
+.beyond-design > p {
+    max-width: 650px;
+    margin: 0 auto 3rem;
+}
+
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hobby-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    background-color: #E3D0C2;
+    color: #8D6F53;
+    border-radius: 50%;
+    font-size: 2rem;
+}
+
+.hobby h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 1.4rem;
+    color: #8D6F53;
+    margin: 0 0 0.5rem;
+}
+
+.hobby p {
+    margin: 0;
+}
+
+
+
+
 /* TABLET */
 
 @media screen and (min-width: 600px) {
     .project-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .hobbies-grid {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
@@ -382,5 +637,21 @@ footer p{
 @media screen and (min-width: 900px) {
     .project-grid {
         grid-template-columns: repeat(3, 1fr);
+    }
+    .about-profile {
+        grid-template-columns: 1fr 1.5fr;
+        gap: 4rem;
+    }
+    .about-info {
+        text-align: left;
+    }
+    .about-intro h2 {
+        font-size: 3rem;
+    }
+    .journey-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 }

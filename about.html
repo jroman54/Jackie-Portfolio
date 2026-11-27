@@ -13,37 +13,184 @@
     <nav>
         <ul>
             <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
     <main>
-        <section>
-            <h2>Background</h2>
-            <p>I'm a web designer who loves creating beautiful, functional, and user-friendly websites. With a background in graphic design, communications, and marketing, I enjoy bringing ideas to life through thoughtful design, creativity, and a touch of whimsy.</p>
+        <section class="about-hero">
+            <h2>Meet the <em>Designer.</em></h2>
+
+            <div class="about-profile">
+                <img src="images/profile.jpeg"
+                    alt="Portrait of Jackie Roman and her dog Maple"
+                    class="profile-photo">
+                <div class="about-intro">
+                    <h3>Hi! I'm Jackie Roman.</h3>
+                    
+                    <p>I'm a creative designer with a background in graphic design, communications, and marketing, and a growing passion for web development.</p>
+
+                    <p>I love bringing ideas to life through thoughtful design, creativity, and a touch of whimsy.</p>
+
+                    <a href="projects.html" class="button">
+                        Explore My Work
+                    </a>
+                </div>
+            </div>
+        
         </section>
-        <section>
-            <h2>Skills &amp; Tools</h2>
-            <ul>
-                <li>HTML &amp; CSS</li>
-                <li>Responsive Design</li>
-                <li>Adobe Photoshop</li>
-                <li>Adobe Illustrator</li>
-                <li>Branding and Marketing</li>
-            </ul>
-        </section>
-        <section>
-            <h2>My Design Philosophy</h2>
-            <p>I believe good design should be both beautiful and functional. I enjoy experimenting with color, typography, and layout to create experiences that feel inviting, intuitive, and memorable. I especially love incorporating playful details into clean, intentional designs.</p>
-        </section>
-        <section>
-            <h2>Beyond Design</h2>
-            <p>When I'm not designing, you can find me exploring new realms (aka reading),painting, or spending time with my family.</p>
-        </section>
-    </main>
-    <footer>
-        <p>Built by Jackie Roman</p>
-    </footer>
+        <section class="creative-journey">
+        <h2>My Creative Journey</h2>
+
+        <p>My background in graphic design, communications,
+            and marketing has shaped the way I approach
+            creative projects. I am currently studying
+            Graphic Information Technology at Arizona
+            State University, expanding my skills in
+            design and web development.</p>
+
+        <div class="journey-grid">
+
+            <article class="journey-card">
+                <h3>Design</h3>
+                <p>Visual storytelling, composition,
+                    and creative expression.</p>
+            </article>
+
+            <article class="journey-card">
+                <h3>Marketing</h3>
+                <p>Meaningful communication, branding,
+                    and audience engagement.</p>
+            </article>
+
+            <article class="journey-card">
+                <h3>Development</h3>
+                <p>Building functional, intuitive,
+                    and accessible websites.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="about-skills">
+        <h2>Skills &amp; Tools</h2>
+
+        <div class="skills-grid">
+
+            <article class="skill-card">
+                <h3>Design Tools</h3>
+                <ul class="skills">
+                    <li>Adobe Illustrator</li>
+                    <li>Adobe Photoshop</li>
+                </ul>
+            </article>
+
+            <article class="skill-card">
+                <h3>Web Development</h3>
+                <ul class="skills">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>Responsive Design</li>
+                    <li>GitHub</li>
+                </ul>
+            </article>
+
+            <article class="skill-card">
+                <h3>Creative Skills</h3>
+                <ul class="skills">
+                    <li>Graphic Design</li>
+                    <li>Typography</li>
+                    <li>Visual Composition</li>
+                    <li>Digital Illustration</li>
+                </ul>
+            </article>
+
+            <article class="skill-card">
+                <h3>Professional Skills</h3>
+                <ul class="skills">
+                    <li>Branding</li>
+                    <li>Marketing</li>
+                    <li>Communications</li>
+                </ul>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="design-philosophy">
+        <h2>My Design Philosophy</h2>
+
+        <p class="design-quote">
+            Beautiful by design.<br>
+            Meaningful by purpose.
+        </p>
+
+        <p>I believe creativity and functionality should
+            complement one another. My goal is to create
+            designs that are visually engaging, intuitive,
+            and meaningful while keeping the needs of
+            the audience at the center of every project.</p>
+    </section>
+
+    <section class="beyond-design">
+        <h2>Beyond <em>Design.</em></h2>
+
+        <p>When I'm not designing, you can usually find me
+        exploring new realms, getting creative with
+        paint, or making memories with my family.</p>
+
+        <div class="hobbies-grid">
+
+        <div class="hobby">
+            <span class="hobby-icon" aria-hidden="true">📖</span>
+            <h3>Reading</h3>
+            <p>Exploring new realms.</p>
+        </div>
+
+        <div class="hobby">
+            <span class="hobby-icon" aria-hidden="true">🎨</span>
+            <h3>Painting</h3>
+            <p>Creating beyond the screen.</p>
+        </div>
+
+        <div class="hobby">
+            <span class="hobby-icon" aria-hidden="true">♡</span>
+            <h3>Family</h3>
+            <p>Making little memories.</p>
+        </div>
+
+        </div>
+    </section>
+
+    <section class="contact-cta">
+        <h2>Let's Work <em>Together.</em></h2>
+
+        <p>I'd love to hear about your next creative
+            project.</p>
+
+        <a href="contact.html" class="button">
+            Get in Touch
+        </a>
+    </section>
+</main>
+<footer>
+    <h2>Jackie Roman</h2>
+
+    <ul class="footer-links">
+         <li>
+            <a href="https://github.com/jroman54">
+                GitHub
+            </a>
+        </li>
+        <li>
+            <a href="contact.html">
+                Contact
+            </a>
+        </li>
+    </ul>
+
+    <p>Designed and built by Jackie Roman</p>
+</footer>
 </body>
 </html>
