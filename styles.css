@@ -1,7 +1,7 @@
 /* CSS by Jackie Roman */
 
 /* Color Palette:
-   - Primary: #8D6F53
+   - Primary: #755A43
    - Secondary: #929B96
    - Accent: #E3D0C2
    - Background: #FAF9F7
@@ -17,6 +17,8 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     line-height: 1.6;
+    display: grid;
+    grid-template-columns: 1fr;
 }
 
 header {
@@ -75,20 +77,7 @@ main {
 }
 
 h2 {
-    color: #8D6F53;
-}
-
-.card {
-    background-color: #EDE4DB;
-}
-
-aside {
-    background-color: #E3D0C2;
-}
-
-button {
-    background-color: #8D6F53;
-    color: #FFFFFF;
+    color: #755A43;
 }
 
 footer {
@@ -135,15 +124,6 @@ footer p{
 
 /* HOME PAGE - HERO SECTION */
 
-.hero::before {
-    content: "──── ✧ ────";
-    display: block;
-    color: #8D6F53;
-    font-size: 1.5rem;
-    letter-spacing: 4px;
-    margin-bottom: 1.5rem;
-}
-
 .hero {
     text-align: center;
     padding: 4rem 1.5rem;
@@ -171,15 +151,6 @@ footer p{
 }
 
 /* HOME PAGE - INTRODUCTION */
-
-.introduction::before {
-    content: "──── ✧ ────";
-    display: block;
-    color: #8D6F53;
-    font-size: 1.5rem;
-    letter-spacing: 4px;
-    margin-bottom: 1.5rem;
-}
 
 .introduction {
     text-align: center;
@@ -219,15 +190,14 @@ footer p{
 
 .button {
     display: inline-block;
-    background-color: #8D6F53;
+    background-color: #755A43;
     color: #FFFFFF;
     text-decoration: none;
     padding: 0.75rem 1.5rem;
-    border: 2px solid #8D6F53;
+    border: 2px solid #755A43;
     border-radius: 6px;
     font-weight: bold;
     margin: 0.25rem;
-    transition: background-color 0.3s;
 }
 
 .button:hover {
@@ -237,7 +207,7 @@ footer p{
 
 .button-secondary {
     background-color: transparent;
-    color: #8D6F53;
+    color: #755A43;
 }
 
 .button-secondary:hover {
@@ -277,15 +247,9 @@ footer p{
     overflow: hidden;
     text-align: left;
     box-shadow: 0 4px 12px rgba(48, 40, 32, 0.1);
-    transition: transform 0.3s, box-shadow 0.3s;
     display: flex;
     flex-direction: column;
 }
-
-.project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(48, 40, 32, 0.15);
-}   
 
 .project-card img {
     width: 100%;
@@ -309,7 +273,7 @@ footer p{
 }
 
 .project-info .category {
-    color: #8d6f53;
+    color: #755A43;
     text-transform: uppercase;
     letter-spacing: 1px;
     font-size: 0.8rem;
@@ -323,7 +287,7 @@ footer p{
 }
 
 .project-info a{
-    color: #8D6F53;
+    color: #755A43;
     text-decoration: none;
     font-weight: bold;
     margin-top: auto;
@@ -377,15 +341,6 @@ footer p{
     text-align: center;
 }
 
-.about-hero::before {
-    content: "──── ✧ ────";
-    display: block;
-    color: #8D6F53;
-    font-size: 1.5rem;
-    letter-spacing: 4px;
-    margin-bottom: 1.5rem;
-}
-
 .about-hero h2 {
     font-family: Georgia, serif;
     font-size: 2.5rem;
@@ -420,7 +375,7 @@ footer p{
 
 .about-intro h3 {
     font-family: Georgia, serif;
-    color: #8D6F53;
+    color: #755A43;
     font-size: 2rem;
     font-weight: normal;
     margin: 0 0 1rem;
@@ -469,7 +424,7 @@ footer p{
     font-family: Georgia, serif;
     font-size: 1.5rem;
     font-weight: normal;
-    color: #8D6F53;
+    color: #755A43;
     margin: 0 0 1rem;
 }
 
@@ -510,7 +465,7 @@ footer p{
     font-family: Georgia, serif;
     font-size: 1.5rem;
     font-weight: normal;
-    color: #8D6F53;
+    color: #755A43;
     margin: 0 0 1.25rem;
 }
 
@@ -528,15 +483,6 @@ footer p{
     background-color: #EDE4DB;
     text-align: center;
     padding: 4rem 1.5rem;
-}
-
-.design-philosophy::before {
-    content: "──── ✧ ────";
-    display: block;
-    color: #8D6F53;
-    font-size: 1.5rem;
-    letter-spacing: 4px;
-    margin-bottom: 1.5rem;
 }
 
 .design-philosophy h2 {
@@ -598,7 +544,7 @@ footer p{
     height: 80px;
     margin: 0 auto 1rem;
     background-color: #E3D0C2;
-    color: #8D6F53;
+    color: #755A43;
     border-radius: 50%;
     font-size: 2rem;
 }
@@ -607,7 +553,7 @@ footer p{
     font-family: Georgia, serif;
     font-weight: normal;
     font-size: 1.4rem;
-    color: #8D6F53;
+    color: #755A43;
     margin: 0 0 0.5rem;
 }
 
@@ -615,8 +561,152 @@ footer p{
     margin: 0;
 }
 
+/* PROJECTS PAGE - HERO */
 
+.projects-hero {
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
 
+.projects-hero h2 {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    font-weight: normal;
+    line-height: 1.2;
+    margin: 0 0 1.5rem;
+}
+
+.projects-hero h2 em {
+    display: block;
+    font-size: 1.3em;
+}
+
+.projects-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* PROJECTS PAGE - PORTFOLIO SECTIONS */
+
+.web-projects,
+.graphic-projects {
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.web-projects {
+    background-color: #EDE4DB;
+}
+
+.graphic-projects {
+    background-color: #FAF9F7;
+}
+
+.web-projects h2,
+.graphic-projects h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0 0 1rem;
+}
+
+.web-projects > p,
+.graphic-projects > p {
+    max-width: 650px;
+    margin: 0 auto 2.5rem;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.graphic-projects .project-card {
+    background-color: #EDE4DB;
+}
+
+/* PROJECTS PAGE - PROJECT IMAGES */
+
+.web-projects .project-card img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: #EDE4DB;
+}
+.graphic-projects .project-card > a{
+    display: block;
+    overflow: hidden;
+}
+.graphic-projects .project-card img {
+    height: 400px;
+    object-fit: contain;
+}
+
+.portfolio-grid .project-info .skills {
+    justify-content: flex-start;
+    margin: 1rem 0;
+}
+
+.portfolio-grid .skills li {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.9rem;
+}
+
+.graphic-projects .skills li {
+    background-color: #FAF9F7;
+}
+.project-card img.lightstick-preview {
+    background-color: #181818;
+}
+
+/* CONTACT PAGE - HERO SECTION*/
+
+.contact-hero {
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+.contact-hero h2 {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    font-weight: normal;
+    line-height: 1.2;
+    margin: 0 0 1.5rem;
+}
+.contact-hero h2 em {
+    display: block;
+    font-size: 1.3em;
+}
+.contact-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* CONTACT PAGE - CONTACT INFO */
+
+.contact-info {
+    background-color: #EDE4DB;
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+.contact-info h2 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0 0 1.5rem;
+}
+.contact-info a {
+    color: #755A43;
+    text-decoration: none;
+    font-weight: bold;
+}
+.contact-info a:hover {
+    text-decoration: underline;
+}
 
 /* TABLET */
 
@@ -630,6 +720,9 @@ footer p{
     .hobbies-grid {
         grid-template-columns: repeat(3, 1fr);
     }
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 /* DESKTOP */
@@ -642,16 +735,19 @@ footer p{
         grid-template-columns: 1fr 1.5fr;
         gap: 4rem;
     }
-    .about-info {
+    .about-intro {
         text-align: left;
     }
-    .about-intro h2 {
+    .about-intro h3 {
         font-size: 3rem;
     }
     .journey-grid {
         grid-template-columns: repeat(3, 1fr);
     }
-    .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
+    .projects-hero h2 {
+        font-size: 3rem;
+    }
+    .graphic-projects .project-card img {
+        height: 500px;
     }
 }
